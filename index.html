@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kinshuk Malik's cybersecurity and developer portfolio.">
+  <title>Kinshuk Malik | Cybersecurity Portfolio</title>
+  <style>
+    :root {
+      --navy: #142b4a;
+      --blue: #2563a6;
+      --pale: #eef5fc;
+      --ink: #263445;
+      --muted: #617184;
+      --line: #d9e3ee;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: #f7f9fc;
+      line-height: 1.7;
+      max-width: 1000px;
+      margin: 38px auto;
+      padding: 0 22px;
+    }
+
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 6px solid var(--navy);
+      border-radius: 12px;
+      padding: 34px;
+      box-shadow: 0 8px 28px rgba(20, 43, 74, 0.06);
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      line-height: 1.2;
+      margin: 8px 0 10px;
+    }
+
+    .subtitle { color: var(--muted); font-size: 1.05rem; }
+
+    .badges { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .badge {
+      display: inline-block;
+      background: var(--pale);
+      color: var(--navy);
+      border: 1px solid #d7e6f5;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 16px 4px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    section {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 26px 30px;
+      margin: 18px 0;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+      padding-left: 12px;
+      border-left: 5px solid var(--blue);
+    }
+
+    h3 { color: var(--navy); font-size: 1.05rem; margin-bottom: 8px; }
+
+    .card {
+      background: #fbfdff;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 19px;
+      margin: 13px 0;
+    }
+
+    .card p { margin: 6px 0; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+
+    .skill {
+      background: var(--pale);
+      border-radius: 8px;
+      padding: 11px 14px;
+    }
+
+    .skill strong { color: var(--navy); display: block; }
+
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--line); }
+    th { background: var(--navy); color: white; }
+    tr:nth-child(even) td { background: #f5f8fc; }
+
+    .contact p { margin: 7px 0; overflow-wrap: anywhere; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 22px 8px 30px;
+    }
+
+    @media (max-width: 600px) {
+      body { margin: 16px auto; padding: 0 12px; }
+      header, section { padding: 22px 18px; }
+      nav { gap: 11px; }
+      table { font-size: 0.88rem; }
+      th, td { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <p class="eyebrow">Student Developer Portfolio</p>
+    <h1>Hi, I'm Kinshuk Malik</h1>
+    <p class="subtitle">B.Sc. Cyber Security Student · K.R. Mangalam University · Expected Graduation: 2029</p>
+    <div class="badges" aria-label="Technical interests">
+      <span class="badge">Python</span>
+      <span class="badge">Linux & Bash</span>
+      <span class="badge">Git & GitHub</span>
+      <span class="badge">Cybersecurity</span>
+      <span class="badge">Web Development</span>
+      <span class="badge">REST APIs</span>
+    </div>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#roadmap">Learning Roadmap</a>
+    <a href="#progress">Progress</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a B.Sc. Cyber Security student at K.R. Mangalam University with an interest
+        in cybersecurity, programming, and practical problem-solving. I am building my
+        foundations in Python, Linux, Git, and web technologies while documenting my
+        learning through hands-on lab work. My goal is to develop practical security
+        skills and create useful tools, including a personal cybersecurity vulnerability
+        scanner project.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+
+      <article class="card">
+        <h3>CSE103 Lab — Git, Linux, Shell Scripting & API Practice</h3>
+        <p>
+          A lab-work repository documenting practical exercises in Git and GitHub,
+          Linux commands, Bash scripting, Markdown documentation, and REST API
+          interaction. Update this description if your repository contains a different
+          set of completed exercises.
+        </p>
+        <p><strong>Technologies:</strong> Git, GitHub, Linux, Bash, Python, curl, jq</p>
+        <p><a href="https://github.com/kinshukmalik15/cse103-lab-LAB3" target="_blank" rel="noopener noreferrer">View lab repository on GitHub</a></p>
+      </article>
+
+      <article class="card">
+        <h3>DeveloperPortfolio</h3>
+        <p>
+          A central portfolio repository bringing together my lab work, professional
+          profile links, learning roadmap, coding-platform progress, and this portfolio
+          website.
+        </p>
+        <p><strong>Technologies:</strong> Markdown, HTML, CSS, Git, GitHub Pages</p>
+        <p><a href="https://github.com/kinshukmalik15/DeveloperPortfolio" target="_blank" rel="noopener noreferrer">View DeveloperPortfolio repository</a></p>
+      </article>
+
+      <article class="card">
+        <h3>Cybersecurity Vulnerability Scanner</h3>
+        <p>
+          Planned personal project: a beginner-friendly tool to help identify and
+          report selected security weaknesses in systems that I own or have explicit
+          permission to test. The project will be developed and documented as my
+          cybersecurity skills progress.
+        </p>
+        <p><strong>Planned focus:</strong> Python, security fundamentals, safe testing, reporting</p>
+        <p class="meta">Status: Planned / in development — update this status as work progresses.</p>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills">
+        <div class="skill"><strong>Programming</strong>Python</div>
+        <div class="skill"><strong>Operating Systems</strong>Linux and Bash</div>
+        <div class="skill"><strong>Version Control</strong>Git and GitHub</div>
+        <div class="skill"><strong>Core Computer Science</strong>Data Structures and Algorithms</div>
+        <div class="skill"><strong>Data</strong>Database fundamentals</div>
+        <div class="skill"><strong>Web</strong>HTML, CSS and web development fundamentals</div>
+        <div class="skill"><strong>Security Interest</strong>Cybersecurity fundamentals</div>
+        <div class="skill"><strong>Tools</strong>VS Code, Terminal, curl</div>
+      </div>
+      <p class="meta" style="margin-top:12px">
+        Skills are being developed through coursework, lab exercises, and independent practice.
+      </p>
+    </section>
+
+    <section id="roadmap">
+      <h2>Learning Roadmap</h2>
+      <p>
+        I am following a structured six-semester learning roadmap covering programming,
+        Linux, problem-solving, databases, web development, and my selected
+        specialisation, Track C.
+      </p>
+      <p style="margin-top:10px">
+        <a href="https://github.com/kinshukmalik15/DeveloperPortfolio/blob/main/LEARNING_ROADMAP.md" target="_blank" rel="noopener noreferrer">
+          View my LEARNING_ROADMAP.md on GitHub
+        </a>
+      </p>
+    </section>
+
+    <section id="progress">
+      <h2>Coding Platforms & Progress</h2>
+      <table>
+        <thead>
+          <tr><th>Platform</th><th>Purpose</th><th>Progress</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>HackerRank</td><td>Python and programming practice</td><td>Update with your current status</td></tr>
+          <tr><td>LeetCode</td><td>Data structures and algorithms</td><td>Update with problems solved</td></tr>
+          <tr><td>freeCodeCamp</td><td>Web development learning</td><td>Update with your current status</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px">
+        <a href="https://github.com/kinshukmalik15/DeveloperPortfolio/blob/main/PROGRESS.md" target="_blank" rel="noopener noreferrer">
+          View my coding-platform progress tracker
+        </a>
+      </p>
+      <p class="meta" style="margin-top:8px">
+        Add your actual public platform profile links and earned certificate verification links when available.
+      </p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact & Profiles</h2>
+      <p><strong>GitHub:</strong> <a href="https://github.com/kinshukmalik15" target="_blank" rel="noopener noreferrer">github.com/kinshukmalik15</a></p>
+      <p><strong>LinkedIn:</strong> Add your exact LinkedIn profile URL here.</p>
+      <p><strong>Email:</strong> <a href="mailto:kinshukmalik1508@gmail.com">kinshukmalik1508@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    Built with HTML and CSS · Hosted with GitHub Pages · Last updated: December 2026
+  </footer>
+</body>
+</html>
